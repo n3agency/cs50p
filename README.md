@@ -131,8 +131,3 @@ As per the course's [Policy](https://cs50.harvard.edu/python/honesty/):
 
 <br><hr>
 
-## Others
-- 
-### [CS50x Additional Practices, Labs and Problem Sets solutions](https://github.com/iz00/CS50x/).
-- 
-### [CS50w Projects](https://github.com/iz00/CS50w).
