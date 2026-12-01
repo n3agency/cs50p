@@ -1,9 +1,7 @@
 <div align="center">
 
   # CS50 Python Problem Sets Solutions
-  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" height="150px" />&nbsp;
- 
- <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" alt="Python icon" title="Python" height="150px" />
+  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" height="150px" />&nbsp;<img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" alt="Python icon" title="Python" height="150px" />
 
 </div>
 
